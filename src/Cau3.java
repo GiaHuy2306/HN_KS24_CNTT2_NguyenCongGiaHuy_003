@@ -19,8 +19,17 @@ public class Cau3 {
             stack.push(inputs[i]);
         }
 
-        for (int i = 0; i < stack.size(); i++) {
-
+        for (int i = 0; i < stack.size() / 2; i++) {
+            for (int j = stack.size() / 2; j >= 0; j--) {
+                if (stack.peek().equals(stack.peek())) {
+                    stack.pop();
+                }
+            }
+        }
+        if (stack.isEmpty()) {
+            System.out.println(true);
+        }else {
+            System.out.println(false);
         }
 
         // ({[]})
